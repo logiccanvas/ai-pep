@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "routes": {
+    "discovery": {
+      "skills": [
+        "product-discovery"
+      ],
+      "records": {
+        "product_brief": "create-or-update",
+        "gate_decisions": "if-present"
+      },
+      "templates": {
+        "product_brief": "product-brief.md",
+        "gate_decisions": "gate-decision.md"
+      },
+      "controls": [
+        "SEC-01",
+        "SEC-02",
+        "SEC-03"
+      ],
+      "gates": [
+        "G1"
+      ],
+      "surface_required": false
+    },
+    "requirements": {
+      "skills": [
+        "requirements-engineering"
+      ],
+      "records": {
+        "product_brief": "required",
+        "product_requirements": "create-or-update",
+        "gate_decisions": "required"
+      },
+      "templates": {
+        "product_requirements": "product-requirements.md",
+        "gate_decisions": "gate-decision.md",
+        "product_brief": "product-brief.md"
+      },
+      "controls": [
+        "ENG-01",
+        "ENG-02",
+        "ENG-03",
+        "ENG-05",
+        "ENG-08",
+        "SEC-01",
+        "SEC-02",
+        "SEC-03"
+      ],
+      "gates": [
+        "G2"
+      ],
+      "surface_required": false
+    },
+    "architecture": {
+      "skills": [
+        "solution-architecture"
+      ],
+      "records": {
+        "product_requirements": "required",
+        "solution_design": "create-or-update",
+        "gate_decisions": "required"
+      },
+      "templates": {
+        "solution_design": "solution-design.md",
+        "gate_decisions": "gate-decision.md",
+        "adr": "architecture-decision.md",
+        "product_requirements": "product-requirements.md"
+      },
+      "controls": [
+        "ENG-01",
+        "ENG-02",
+        "ENG-03",
+        "ENG-16",
+        "SEC-01",
+        "SEC-02",
+        "SEC-03"
+      ],
+      "gates": [
+        "G3"
+      ],
+      "surface_required": true
+    },
+    "feature": {
+      "skills": [
+        "feature-development"
+      ],
+      "records": {
+        "active_task": "required",
+        "product_requirements": "required",
+        "solution_design": "required",
+        "gate_decisions": "required"
+      },
+      "templates": {
+        "active_task": "feature-change.md",
+        "gate_decisions": "gate-decision.md",
+        "product_requirements": "product-requirements.md",
+        "solution_design": "solution-design.md"
+      },
+      "controls": [
+        "ENG-01",
+        "ENG-02",
+        "ENG-03",
+        "ENG-04",
+        "ENG-14",
+        "ENG-15",
+        "SEC-01",
+        "SEC-02",
+        "SEC-03",
+        "DOD-01",
+        "DOD-02",
+        "DOD-03",
+        "DOD-04",
+        "DOD-06",
+        "DOD-07",
+        "DOD-08"
+      ],
+      "gates": [
+        "G4",
+        "G5"
+      ],
+      "surface_required": true
+    },
+    "ai": {
+      "skills": [
+        "ai-engineering"
+      ],
+      "records": {
+        "product_requirements": "required",
+        "solution_design": "required",
+        "runtime_ai": "create-or-update",
+        "active_task": "if-present",
+        "gate_decisions": "required"
+      },
+      "templates": {
+        "runtime_ai": "runtime-ai-design.md",
+        "gate_decisions": "gate-decision.md",
+        "product_requirements": "product-requirements.md",
+        "solution_design": "solution-design.md",
+        "active_task": "feature-change.md"
+      },
+      "controls": [
+        "ENG-01",
+        "ENG-03",
+        "ENG-14",
+        "SEC-01",
+        "SEC-02",
+        "SEC-03",
+        "SEC-05",
+        "SEC-09",
+        "SEC-10",
+        "SEC-11",
+        "SEC-12",
+        "AI-01",
+        "AI-02",
+        "AI-03",
+        "AI-04",
+        "AI-10",
+        "AI-11",
+        "AI-12",
+        "AI-13",
+        "AI-14",
+        "DOD-05"
+      ],
+      "gates": [
+        "G3",
+        "G5",
+        "G6"
+      ],
+      "surface_required": false
+    },
+    "review": {
+      "skills": [
+        "quality-assurance"
+      ],
+      "records": {
+        "active_task": "required",
+        "product_requirements": "required",
+        "solution_design": "required",
+        "verification": "if-present",
+        "gate_decisions": "required"
+      },
+      "templates": {
+        "verification": "verification-plan.md",
+        "gate_decisions": "gate-decision.md",
+        "active_task": "feature-change.md",
+        "product_requirements": "product-requirements.md",
+        "solution_design": "solution-design.md"
+      },
+      "controls": [
+        "ENG-14",
+        "ENG-15",
+        "SEC-01",
+        "SEC-02",
+        "SEC-03",
+        "SEC-15",
+        "DOD-01",
+        "DOD-02",
+        "DOD-03",
+        "DOD-04",
+        "DOD-06",
+        "DOD-07",
+        "DOD-08"
+      ],
+      "gates": [
+        "G5"
+      ],
+      "surface_required": true
+    },
+    "release": {
+      "skills": [
+        "release-management"
+      ],
+      "records": {
+        "release": "create-or-update",
+        "operations": "required",
+        "verification": "required",
+        "gate_decisions": "required"
+      },
+      "templates": {
+        "release": "release-record.md",
+        "gate_decisions": "gate-decision.md",
+        "operations": "service-operations.md",
+        "verification": "verification-plan.md"
+      },
+      "controls": [
+        "ENG-13",
+        "ENG-15",
+        "ENG-17",
+        "ENG-18",
+        "ENG-19",
+        "SEC-01",
+        "SEC-02",
+        "SEC-03",
+        "SEC-12",
+        "SEC-13",
+        "SEC-14",
+        "SEC-15",
+        "DOD-09",
+        "DOD-10",
+        "DOD-11",
+        "DOD-12"
+      ],
+      "gates": [
+        "G6",
+        "G7"
+      ],
+      "surface_required": true
+    },
+    "incident": {
+      "skills": [
+        "release-management"
+      ],
+      "records": {
+        "operations": "required",
+        "active_task": "create-or-update"
+      },
+      "templates": {
+        "active_task": "incident.md",
+        "operations": "service-operations.md"
+      },
+      "controls": [
+        "ENG-17",
+        "ENG-18",
+        "ENG-19",
+        "SEC-01",
+        "SEC-02",
+        "SEC-03",
+        "SEC-12",
+        "SEC-15"
+      ],
+      "gates": [],
+      "surface_required": false
+    },
+    "outcome-review": {
+      "skills": [
+        "release-management"
+      ],
+      "records": {
+        "release": "required",
+        "operations": "create-or-update",
+        "gate_decisions": "required"
+      },
+      "templates": {
+        "operations": "service-operations.md",
+        "gate_decisions": "gate-decision.md",
+        "release": "release-record.md"
+      },
+      "controls": [
+        "ENG-17",
+        "ENG-18",
+        "SEC-12",
+        "SEC-15"
+      ],
+      "gates": [
+        "G8"
+      ],
+      "surface_required": false
+    },
+    "retirement": {
+      "skills": [
+        "release-management"
+      ],
+      "records": {
+        "operations": "create-or-update",
+        "gate_decisions": "required"
+      },
+      "templates": {
+        "operations": "service-operations.md",
+        "gate_decisions": "gate-decision.md"
+      },
+      "controls": [
+        "ENG-17",
+        "ENG-18",
+        "ENG-19",
+        "SEC-01",
+        "SEC-02",
+        "SEC-03",
+        "SEC-09",
+        "SEC-10",
+        "SEC-11",
+        "SEC-12",
+        "SEC-15"
+      ],
+      "gates": [
+        "retirement"
+      ],
+      "surface_required": false
+    }
+  },
+  "surfaces": {
+    "documentation": {
+      "controls": [],
+      "records": {},
+      "templates": {},
+      "skills": []
+    },
+    "frontend": {
+      "controls": [
+        "ENG-05",
+        "ENG-06",
+        "ENG-07",
+        "SEC-05",
+        "SEC-06",
+        "SEC-07"
+      ],
+      "records": {},
+      "templates": {},
+      "skills": []
+    },
+    "backend": {
+      "controls": [
+        "ENG-08",
+        "ENG-09",
+        "ENG-10",
+        "SEC-05",
+        "SEC-06",
+        "SEC-08"
+      ],
+      "records": {},
+      "templates": {},
+      "skills": []
+    },
+    "data": {
+      "controls": [
+        "ENG-11",
+        "ENG-12",
+        "ENG-13",
+        "ENG-18",
+        "SEC-05",
+        "SEC-09",
+        "SEC-10",
+        "SEC-11"
+      ],
+      "records": {
+        "data_design": "if-present"
+      },
+      "templates": {
+        "data_design": "data-design.md"
+      },
+      "skills": []
+    },
+    "security": {
+      "controls": [
+        "SEC-04",
+        "SEC-05",
+        "SEC-06",
+        "SEC-07",
+        "SEC-08",
+        "SEC-09",
+        "SEC-10",
+        "SEC-11",
+        "SEC-12",
+        "SEC-13",
+        "SEC-14",
+        "SEC-15"
+      ],
+      "records": {
+        "security_privacy": "if-present"
+      },
+      "templates": {
+        "security_privacy": "security-privacy-design.md"
+      },
+      "skills": []
+    },
+    "infrastructure": {
+      "controls": [
+        "ENG-10",
+        "ENG-13",
+        "ENG-16",
+        "ENG-17",
+        "ENG-18",
+        "ENG-19",
+        "SEC-10",
+        "SEC-12",
+        "SEC-13",
+        "SEC-14",
+        "SEC-15"
+      ],
+      "records": {
+        "operations": "if-present"
+      },
+      "templates": {
+        "operations": "service-operations.md"
+      },
+      "skills": []
+    },
+    "ai": {
+      "controls": [
+        "AI-01",
+        "AI-02",
+        "AI-03",
+        "AI-04",
+        "AI-10",
+        "AI-11",
+        "AI-12",
+        "AI-13",
+        "AI-14",
+        "SEC-05",
+        "SEC-06",
+        "SEC-09",
+        "SEC-10",
+        "SEC-11",
+        "SEC-12",
+        "DOD-05"
+      ],
+      "records": {
+        "runtime_ai": "if-present"
+      },
+      "templates": {
+        "runtime_ai": "runtime-ai-design.md"
+      },
+      "skills": [
+        "ai-engineering"
+      ]
+    },
+    "ai-skills": {
+      "controls": [
+        "AI-03",
+        "AI-04",
+        "AI-05",
+        "AI-10",
+        "AI-12",
+        "AI-13"
+      ],
+      "records": {},
+      "templates": {},
+      "skills": [
+        "ai-engineering"
+      ]
+    },
+    "ai-tools": {
+      "controls": [
+        "AI-04",
+        "AI-05",
+        "AI-06",
+        "AI-07",
+        "AI-08",
+        "AI-10",
+        "AI-12",
+        "AI-13",
+        "SEC-05",
+        "SEC-06",
+        "SEC-08",
+        "SEC-12"
+      ],
+      "records": {},
+      "templates": {},
+      "skills": [
+        "ai-engineering"
+      ]
+    },
+    "ai-rag": {
+      "controls": [
+        "AI-04",
+        "AI-09",
+        "AI-10",
+        "AI-11",
+        "AI-12",
+        "AI-13",
+        "SEC-05",
+        "SEC-09",
+        "SEC-11"
+      ],
+      "records": {},
+      "templates": {},
+      "skills": [
+        "ai-engineering"
+      ]
+    }
+  },
+  "gates": {
+    "G1": "checklists/discovery-design-gates.md",
+    "G2": "checklists/discovery-design-gates.md",
+    "G3": "checklists/discovery-design-gates.md",
+    "G4": "checklists/build-feature-gates.md",
+    "G5": "checklists/build-feature-gates.md",
+    "G6": "checklists/release-operations-gates.md",
+    "G7": "checklists/release-operations-gates.md",
+    "G8": "checklists/release-operations-gates.md",
+    "retirement": "checklists/release-operations-gates.md"
+  }
+}

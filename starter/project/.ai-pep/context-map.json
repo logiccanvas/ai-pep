@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "records": {
+    "product_brief": null,
+    "product_requirements": null,
+    "solution_design": null,
+    "data_design": null,
+    "security_privacy": null,
+    "runtime_ai": null,
+    "verification": null,
+    "release": null,
+    "operations": null,
+    "active_task": null,
+    "gate_decisions": null
+  }
+}

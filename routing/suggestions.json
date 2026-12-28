@@ -1,0 +1,27 @@
+{
+  "routes": {
+    "discovery": ["discovery", "new product", "new app", "product idea", "new project", "product discovery", "validate demand", "from scratch", "market research", "new application", "new website", "start a project"],
+    "requirements": ["requirements", "user stories", "acceptance criteria", "mvp", "scope", "requirements document", "prd", "business rules"],
+    "architecture": ["architecture", "system design", "design", "architect", "choose a stack", "technical decision", "adr"],
+    "feature": ["feature", "implement", "add", "build", "create", "develop", "fix", "bug", "repair", "refactor", "migrate", "update", "improve", "change"],
+    "ai": ["evaluate model", "evaluate ai", "ai evaluation", "compare models", "runtime ai", "model selection", "prompt evaluation", "ai design"],
+    "review": ["review", "audit", "verify", "test", "qa", "check", "code review", "pull request", "regression"],
+    "release": ["release", "deploy", "deployment", "ship", "rollout", "rollback", "launch"],
+    "incident": ["incident", "outage", "production down", "service down", "production is down", "production outage", "containment"],
+    "outcome-review": ["outcome review", "post release", "after launch", "post launch", "review outcomes", "review results", "measure outcomes"],
+    "retirement": ["retire", "retirement", "decommission", "sunset", "shut down"]
+  },
+  "surfaces": {
+    "documentation": ["docs", "documentation", "readme", "markdown"],
+    "frontend": ["frontend", "front end", "ui", "browser", "web page", "react", "next js", "vue", "angular", "css", "button", "layout", "screen", "component", "form", "interface", "accessibility", "dashboard", "nextjs"],
+    "backend": ["backend", "back end", "api", "apis", "server", "node js", "nodejs", "express", "nestjs", "nest js", "endpoint", "webhook", "worker", "service"],
+    "data": ["data", "database", "schema", "postgresql", "postgres", "sql", "migration", "storage", "table", "index", "mysql", "prisma"],
+    "security": ["security", "privacy", "authorization", "authentication", "permissions", "login", "access control", "sso", "auth", "rbac", "personal data", "sensitive data", "credentials"],
+    "infrastructure": ["infrastructure", "ci", "cd", "pipeline", "kubernetes", "hosting", "docker", "terraform", "deployment", "deploy", "rollout"],
+    "ai": ["runtime ai", "llm", "inference", "model selection", "chatbot", "ai agent", "model evaluation", "ai evaluation", "generative ai", "ai feature", "compare models", "evaluate ai", "evaluate model", "prompt evaluation", "ai design", "ai powered"],
+    "ai-skills": ["runtime skill", "runtime skills", "agent skill", "agent skills", "ai skills"],
+    "ai-tools": ["mcp", "tool calling", "tool call", "tool calls", "ai tools", "agent tools", "function calling"],
+    "ai-rag": ["rag", "retrieval augmented generation", "vector search", "document retrieval", "ai retrieval", "embeddings"]
+  },
+  "high_assurance": ["high assurance", "high risk", "privileged", "sensitive data", "critical service", "consequential", "medical records", "payment credentials", "production payments"]
+}

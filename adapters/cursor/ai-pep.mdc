@@ -1,0 +1,6 @@
+---
+description: Load the lightweight AI-PEP project instructions and route context by task.
+alwaysApply: true
+---
+
+Read the repository root AGENTS.md before undertaking project work. It is the canonical instruction file. Follow the pinned AI-PEP routing procedure; load only relevant workflow skills, control rows and project artifacts.

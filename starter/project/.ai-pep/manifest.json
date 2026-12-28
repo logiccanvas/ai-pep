@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "product": "<project-name>",
+  "profile": "<lite|standard|high-assurance>",
+  "framework": {
+    "location": "<relative-or-absolute-path-to-framework>",
+    "version": "<pinned-release>",
+    "lock_sha256": "<pinned-lock-sha256>"
+  },
+  "adapters": [],
+  "deviations": []
+}
