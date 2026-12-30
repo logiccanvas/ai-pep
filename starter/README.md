@@ -1,12 +1,38 @@
 # Connect your project to AI-PEP
 
-Three files in your project connect it to AI-PEP.
+Keep AI-PEP and your application in **separate sibling folders**. One AI-PEP checkout can support several projects.
+
+## Set up your project
+
+1. Keep your trusted `ai-pep/` checkout and create a new folder beside it. For an existing application, use its current folder.
+
+   ```text
+   Repos/
+   ├── ai-pep/       # Framework and its own Git repository
+   └── my-store/     # Your application and its own Git repository
+   ```
+
+2. Open `my-store/` in Codex, Claude Code or another coding assistant. Give it read access to the sibling `ai-pep/` folder if needed.
+3. Send this prompt.
+
+   > Set up AI-PEP from ../ai-pep for this project.
+
+4. Review the proposed setup and answer any questions. The agent can initialize the configuration and verify it. If you want Git for the application, ask the agent to initialize it in `my-store/` too. Existing Git history stays intact.
+5. Describe what you want to build. For example, “Use AI-PEP to help me explore an idea for an e-commerce business.”
+
+See the [store walkthrough](../guides/quickstart.md) for the stages and your role in each.
+
+## What connects the folders?
+
+The setup adds three files to your project.
 
 | File | Responsibility |
 |---|---|
 | [`AGENTS.md`](project/AGENTS.md) | Tells your coding agent how to follow AI-PEP and your project rules. |
-| [`.ai-pep/manifest.json`](project/.ai-pep/manifest.json) | Identifies the AI-PEP folder, version and checksum to verify. |
-| [`.ai-pep/context-map.json`](project/.ai-pep/context-map.json) | Points to your requirements, designs, tasks, test results and approvals. |
+| [`.ai-pep/manifest.json`](project/.ai-pep/manifest.json) | Records the framework location, version and checksum. |
+| [`.ai-pep/context-map.json`](project/.ai-pep/context-map.json) | Points to project requirements, designs, tasks and evidence. |
+
+Each folder has its own Git history and remote if configured. Avoid putting the application inside the AI-PEP repository. The initializer creates AI-PEP configuration and can add editor adapters. It does not initialize Git or create application code.
 
 ## How each request works
 
@@ -20,15 +46,9 @@ flowchart TD
     A --> B --> C --> D --> E
 ```
 
-If a requirement or approval is missing, the agent pauses and asks the responsible person.
+The agent asks the responsible person when requirements or approvals are missing.
 
-## Set up your project
-
-Keep a trusted `ai-pep/` folder beside your project. Open the project in your coding assistant and send this prompt.
-
-> Set up AI-PEP from ../ai-pep for this project.
-
-### Choose a starting point
+## Choose a starting point
 
 Your agent recommends a [review profile](../PLAYBOOK.md#4-risk-profiles).
 
@@ -38,7 +58,7 @@ Your agent recommends a [review profile](../PLAYBOOK.md#4-risk-profiles).
 | Standard | Typical products with integrations. |
 | High assurance | Sensitive data, critical services or privileged agents. Requires independent qualified review. |
 
-### Preview setup
+## Preview setup
 
 **For the coding agent**
 
